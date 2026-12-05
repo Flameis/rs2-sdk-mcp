@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rs2-sdk": {
+      "command": "python",
+      "args": ["server.py"]
+    }
+  }
+}

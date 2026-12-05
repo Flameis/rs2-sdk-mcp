@@ -1,0 +1,11 @@
+{
+  "game_root": "C:/Program Files (x86)/Steam/steamapps/common/Rising Storm 2",
+  "server_root": "C:/RS2Server",
+  "umodel": "C:/Tools/umodel/umodel_64.exe",
+  "steamcmd": "C:/Tools/steamcmd/steamcmd.exe",
+  "blender": "C:/Program Files/Blender Foundation/Blender/blender.exe",
+  "steam_user": "your_steam_login",
+  "workshop_staging": "C:/Tools/Workshop",
+  "editor_mode": "hidden",
+  "show_commandlet_console": false
+}

@@ -1,0 +1,5 @@
+work/
+__pycache__/
+*.pyc
+rs2mcp.config.json
+docs/
