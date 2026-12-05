@@ -7,5 +7,6 @@
   "steam_user": "your_steam_login",
   "workshop_staging": "C:/Tools/Workshop",
   "editor_mode": "hidden",
+  "editor_lease_minutes": 15,
   "show_commandlet_console": false
 }
