@@ -332,7 +332,9 @@ def mod_create(name: str, kind: Literal['mutator', 'empty'] = 'mutator', friendl
 # ---------------------------------------------------------------- resources
 @resource('rs2sdk://findings', 'Verified SDK findings', 'What was tested on this SDK install and how it behaved.')
 def findings_resource():
-    return open(os.path.join(env.ROOT, 'docs', 'findings.md'), encoding='utf-8').read()
+    p = os.path.join(env.ROOT, 'docs', 'findings.md')
+    if not os.path.exists(p): return 'No findings file on this install (docs/findings.md is not distributed).'
+    return open(p, encoding='utf-8').read()
 
 
 def _table_resource(topic):

@@ -6,8 +6,7 @@ and handles SDK frontend profiles and Workshop uploads. Python standard library 
 
 Everything here was found through the SDK's own interfaces: the `help` commandlet, the editor's command box and
 native menus, the shipped UnrealScript source and inis, and runtime tests. The binary was not disassembled or
-string-scanned. What was tested and how it behaved: [docs/findings.md](docs/findings.md) (also served to the
-client as the resource `rs2sdk://findings`).
+string-scanned.
 
 ## Setup
 
@@ -37,7 +36,7 @@ claude mcp add --scope user rs2-sdk -- python "<this folder>\server.py"
 
 | Area | Tools |
 |---|---|
-| Editor | `editor_status`, `editor_start`, `editor_visibility`, `editor_lock`, `editor_stop`, `editor_command` (any command-box command), `editor_wait_idle`, `editor_dialogs`, `editor_answer_dialog`, `editor_windows`, `editor_menu`, `editor_menu_invoke`, `editor_load_map`, `editor_save_map`, `editor_import_t3d`, `editor_export_t3d`, `editor_build` (geometry, lighting as a job with Lightmass watching and a verdict, paths, cover, navmesh, all), `editor_map_check`, `editor_kismet` (open, close, paste T3D), `editor_screenshot`, `editor_screenshots` (a shot list in one call), `editor_click_viewport`, `editor_controls` (every panel, status-bar and toolbar button with id and tooltip name), `editor_click_control` (press one by name or id; autosave controls refused). Full surface map: `docs/editor-surface.md` |
+| Editor | `editor_status`, `editor_start`, `editor_visibility`, `editor_lock`, `editor_stop`, `editor_command` (any command-box command), `editor_wait_idle`, `editor_dialogs`, `editor_answer_dialog`, `editor_windows`, `editor_menu`, `editor_menu_invoke`, `editor_load_map`, `editor_save_map`, `editor_import_t3d`, `editor_export_t3d`, `editor_build` (geometry, lighting as a job with Lightmass watching and a verdict, paths, cover, navmesh, all), `editor_map_check`, `editor_kismet` (open, close, paste T3D), `editor_screenshot`, `editor_screenshots` (a shot list in one call), `editor_click_viewport`, `editor_controls` (every panel, status-bar and toolbar button with id and tooltip name), `editor_click_control` (press one by name or id; autosave controls refused). |
 | Content in the editor | `asset_import` (TGA, PNG, WAV, PSK, ASE, OBJ via ASE; factory options on the line; `if_exists`), `asset_create` (*FactoryNew), `package_save`, `object_list`, `object_dump`, `object_export`, `asset_factories` |
 | Content offline | `package_find`, `package_info`, `package_object`, `umodel_list`, `umodel_export` (meshes, animations, textures, sounds; skip flags for each kind, extra umodel switches), `mesh_file_info` (PSK/PSA), `anim_set_from_psa`, `obj_to_ase` |
 | Commandlets | `commandlet_list` (live `help list`), `commandlet_help`, `commandlet_run` (any commandlet, as a job), `script_compile` (make; `packages=` compiles only those, ROEditor.ini restored byte for byte), `cook_content` (brewcontent), `diff_packages`, `tagged_props`, `batch_export`, `job_status`, `job_wait`, `job_list`, `job_cancel` |
@@ -126,5 +125,4 @@ the user's say-so. Set `RS2MCP_OWNER` in a script's environment to give its leas
 | `rs2mcp/convert.py` | OBJ to ASE |
 | `rs2mcp/tools/*.py` | the tools |
 | `rs2mcp/vendor/` | `upk.py` (package reader), `psk.py` (PSK reader) and the AnimSet writer |
-| `docs/findings.md` | test results on this SDK |
 | `tests/` | test runner, stdio client, bisect scripts, Blender FBX export test |
